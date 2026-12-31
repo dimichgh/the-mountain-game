@@ -1,0 +1,2847 @@
+{
+ "about": "Sounds of The Mountain. Loop the small files from loop.start_s to loop.end_s, never from 0. lufs = loudest 400 ms. gain = first guess for a master volume of 0.8.",
+ "gun": {
+  "shots_a_second": 34,
+  "spin_up_s": 0.35
+ },
+ "variants": {
+  "bullet_body": [
+   "bullet_body_1",
+   "bullet_body_2",
+   "bullet_body_3",
+   "bullet_body_4"
+  ],
+  "bullet_ground": [
+   "bullet_ground_1",
+   "bullet_ground_2",
+   "bullet_ground_3",
+   "bullet_ground_4"
+  ],
+  "cable_snap": [
+   "cable_snap_1",
+   "cable_snap_2"
+  ],
+  "cannon": [
+   "cannon_1",
+   "cannon_2",
+   "cannon_3"
+  ],
+  "cannon_far": [
+   "cannon_far_1",
+   "cannon_far_2"
+  ],
+  "claws": [
+   "claws_1",
+   "claws_2",
+   "claws_3",
+   "claws_4"
+  ],
+  "crane_groan": [
+   "crane_groan_1",
+   "crane_groan_2",
+   "crane_groan_3"
+  ],
+  "creak": [
+   "creak_1",
+   "creak_2",
+   "creak_3"
+  ],
+  "dead": [
+   "dead_01",
+   "dead_02",
+   "dead_03",
+   "dead_04",
+   "dead_05",
+   "dead_06",
+   "dead_07",
+   "dead_08",
+   "dead_09",
+   "dead_10",
+   "dead_11",
+   "dead_12",
+   "dead_13",
+   "dead_14",
+   "dead_15",
+   "dead_16",
+   "dead_17",
+   "dead_18"
+  ],
+  "dead_attack": [
+   "dead_attack_1",
+   "dead_attack_2",
+   "dead_attack_3",
+   "dead_attack_4"
+  ],
+  "dead_death": [
+   "dead_death_1",
+   "dead_death_2",
+   "dead_death_3",
+   "dead_death_4"
+  ],
+  "door_hit": [
+   "door_hit_1",
+   "door_hit_2",
+   "door_hit_3"
+  ],
+  "ele_step": [
+   "ele_step_1",
+   "ele_step_2",
+   "ele_step_3",
+   "ele_step_4"
+  ],
+  "growl_far": [
+   "growl_far_1",
+   "growl_far_2",
+   "growl_far_3",
+   "growl_far_4",
+   "growl_far_5",
+   "growl_far_6"
+  ],
+  "horde_howl": [
+   "horde_howl_1",
+   "horde_howl_2",
+   "horde_howl_3"
+  ],
+  "plate_hit": [
+   "plate_hit_1",
+   "plate_hit_2",
+   "plate_hit_3",
+   "plate_hit_4"
+  ],
+  "rocket_hit": [
+   "rocket_hit_1",
+   "rocket_hit_2",
+   "rocket_hit_3"
+  ],
+  "rocket_launch": [
+   "rocket_launch_1",
+   "rocket_launch_2",
+   "rocket_launch_3"
+  ],
+  "shell_hit": [
+   "shell_hit_1",
+   "shell_hit_2",
+   "shell_hit_3"
+  ],
+  "siege": [
+   "siege_1",
+   "siege_2"
+  ],
+  "slide": [
+   "slide_1",
+   "slide_2"
+  ],
+  "step": [
+   "step_1",
+   "step_2",
+   "step_3",
+   "step_4"
+  ]
+ },
+ "sounds": {
+  "gun_loop": {
+   "file": "small/gun_loop.m4a",
+   "master": "master/gun_loop.wav",
+   "group": "gun",
+   "place": "near",
+   "seconds": 4.0,
+   "channels": 1,
+   "lufs": -8.7,
+   "peak_db": -1.0,
+   "bytes": 61290,
+   "gain": 0.55,
+   "use": "start exactly 0.35 s after gun_up; one per firing machine, at most 3 near ones; crossfade to gun_loop_far from 25 to 60 m; pitch 0.97 to 1.03 per machine",
+   "full_until_m": 6,
+   "gone_at_m": 60,
+   "loop": {
+    "start_s": 0.1,
+    "end_s": 4.1,
+    "master_samples": 192000
+   },
+   "join": {
+    "step_at_join": 0.1458,
+    "largest_step_inside": 0.3782,
+    "level_jump_at_join_db": 1.1,
+    "level_jump_inside_db": 1.8
+   },
+   "shots_a_second": 34.0,
+   "made_layer": true,
+   "recordings": [
+    "fifty",
+    "land",
+    "motor",
+    "ship"
+   ]
+  },
+  "gun_up": {
+   "file": "small/gun_up.m4a",
+   "master": "master/gun_up.wav",
+   "group": "gun",
+   "place": "near",
+   "seconds": 0.4,
+   "channels": 1,
+   "lufs": -15.5,
+   "peak_db": -6.0,
+   "bytes": 7415,
+   "gain": 0.7,
+   "use": "on trigger; fire (picture, damage, gun_loop) begins at 0.35 s",
+   "full_until_m": 4,
+   "gone_at_m": 40,
+   "made_layer": false,
+   "recordings": [
+    "metalhit",
+    "motor",
+    "ship"
+   ]
+  },
+  "gun_down": {
+   "file": "small/gun_down.m4a",
+   "master": "master/gun_down.wav",
+   "group": "gun",
+   "place": "near",
+   "seconds": 2.0,
+   "channels": 1,
+   "lufs": -13.8,
+   "peak_db": -1.0,
+   "bytes": 30115,
+   "gain": 0.55,
+   "use": "on release, at the same moment stop gun_loop with a 15 ms fade; file starts at the loudness of the loop",
+   "full_until_m": 6,
+   "gone_at_m": 80,
+   "made_layer": false,
+   "recordings": [
+    "brass",
+    "fifty",
+    "gau12",
+    "land",
+    "motor",
+    "ship"
+   ]
+  },
+  "gun_tail": {
+   "file": "small/gun_tail.m4a",
+   "master": "master/gun_tail.wav",
+   "group": "gun",
+   "place": "far",
+   "seconds": 3.4,
+   "channels": 1,
+   "lufs": -16.0,
+   "peak_db": -3.0,
+   "bytes": 50091,
+   "gain": 0.5,
+   "use": "together with gun_down, also after far guns; not more than one every 0.4 s",
+   "full_until_m": 10,
+   "gone_at_m": 400,
+   "made_layer": false,
+   "recordings": [
+    "ashland",
+    "fifty",
+    "land",
+    "motor",
+    "ship",
+    "thunder"
+   ]
+  },
+  "gun_loop_far": {
+   "file": "small/gun_loop_far.m4a",
+   "master": "master/gun_loop_far.wav",
+   "group": "gun",
+   "place": "far",
+   "seconds": 4.0,
+   "channels": 1,
+   "lufs": -15.1,
+   "peak_db": -3.0,
+   "bytes": 61290,
+   "gain": 0.6,
+   "use": "other machines from 40 to 150 m",
+   "full_until_m": 40,
+   "gone_at_m": 250,
+   "loop": {
+    "start_s": 0.1,
+    "end_s": 4.1,
+    "master_samples": 192000
+   },
+   "join": {
+    "step_at_join": 0.0047,
+    "largest_step_inside": 0.0076,
+    "level_jump_at_join_db": 3.1,
+    "level_jump_inside_db": 3.4
+   },
+   "shots_a_second": 34.0,
+   "made_layer": false,
+   "recordings": [
+    "fifty",
+    "land",
+    "motor",
+    "ship"
+   ]
+  },
+  "cannon_1": {
+   "file": "small/cannon_1.m4a",
+   "master": "master/cannon_1.wav",
+   "group": "cannon",
+   "place": "near",
+   "seconds": 5.6,
+   "channels": 1,
+   "lufs": -9.2,
+   "peak_db": -1.0,
+   "bytes": 81266,
+   "gain": 1.0,
+   "use": "pick at random, never the same twice; turn everything else down 9 dB for 0.7 s",
+   "full_until_m": 12,
+   "gone_at_m": 200,
+   "made_layer": true,
+   "recordings": [
+    "gunline",
+    "m777",
+    "mortar",
+    "thunder"
+   ]
+  },
+  "cannon_2": {
+   "file": "small/cannon_2.m4a",
+   "master": "master/cannon_2.wav",
+   "group": "cannon",
+   "place": "near",
+   "seconds": 5.6,
+   "channels": 1,
+   "lufs": -9.2,
+   "peak_db": -1.0,
+   "bytes": 81266,
+   "gain": 1.0,
+   "use": "pick at random, never the same twice; turn everything else down 9 dB for 0.7 s",
+   "full_until_m": 12,
+   "gone_at_m": 200,
+   "made_layer": true,
+   "recordings": [
+    "cannonshot",
+    "gunline",
+    "m777",
+    "thunder"
+   ]
+  },
+  "cannon_3": {
+   "file": "small/cannon_3.m4a",
+   "master": "master/cannon_3.wav",
+   "group": "cannon",
+   "place": "near",
+   "seconds": 5.6,
+   "channels": 1,
+   "lufs": -9.6,
+   "peak_db": -1.0,
+   "bytes": 81266,
+   "gain": 1.0,
+   "use": "pick at random, never the same twice; turn everything else down 9 dB for 0.7 s",
+   "full_until_m": 12,
+   "gone_at_m": 200,
+   "made_layer": true,
+   "recordings": [
+    "gunline",
+    "inch8",
+    "thunder"
+   ]
+  },
+  "cannon_far_1": {
+   "file": "small/cannon_far_1.m4a",
+   "master": "master/cannon_far_1.wav",
+   "group": "cannon",
+   "place": "far",
+   "seconds": 6.0,
+   "channels": 1,
+   "lufs": -10.9,
+   "peak_db": -3.0,
+   "bytes": 87017,
+   "gain": 0.8,
+   "use": "delay = distance / 340 s",
+   "full_until_m": 60,
+   "gone_at_m": 800,
+   "made_layer": true,
+   "recordings": [
+    "distant",
+    "m777",
+    "thunder"
+   ]
+  },
+  "cannon_far_2": {
+   "file": "small/cannon_far_2.m4a",
+   "master": "master/cannon_far_2.wav",
+   "group": "cannon",
+   "place": "far",
+   "seconds": 6.0,
+   "channels": 1,
+   "lufs": -10.6,
+   "peak_db": -3.0,
+   "bytes": 87017,
+   "gain": 0.8,
+   "use": "delay = distance / 340 s",
+   "full_until_m": 60,
+   "gone_at_m": 800,
+   "made_layer": true,
+   "recordings": [
+    "distant",
+    "gunline",
+    "thunder"
+   ]
+  },
+  "shell_hit_1": {
+   "file": "small/shell_hit_1.m4a",
+   "master": "master/shell_hit_1.wav",
+   "group": "cannon",
+   "place": "mid",
+   "seconds": 5.2,
+   "channels": 1,
+   "lufs": -9.0,
+   "peak_db": -1.6,
+   "bytes": 75515,
+   "gain": 0.9,
+   "use": "delay = distance / 340 s",
+   "full_until_m": 20,
+   "gone_at_m": 300,
+   "made_layer": true,
+   "recordings": [
+    "dirt",
+    "ex_land",
+    "ex_violent",
+    "gunline",
+    "rocks",
+    "stone"
+   ]
+  },
+  "shell_hit_2": {
+   "file": "small/shell_hit_2.m4a",
+   "master": "master/shell_hit_2.wav",
+   "group": "cannon",
+   "place": "mid",
+   "seconds": 5.2,
+   "channels": 1,
+   "lufs": -9.0,
+   "peak_db": -2.2,
+   "bytes": 75515,
+   "gain": 0.9,
+   "use": "delay = distance / 340 s",
+   "full_until_m": 20,
+   "gone_at_m": 300,
+   "made_layer": true,
+   "recordings": [
+    "dirt",
+    "ex_debris",
+    "ex_land",
+    "gunline",
+    "rocks",
+    "stone"
+   ]
+  },
+  "shell_hit_3": {
+   "file": "small/shell_hit_3.m4a",
+   "master": "master/shell_hit_3.wav",
+   "group": "cannon",
+   "place": "mid",
+   "seconds": 5.2,
+   "channels": 1,
+   "lufs": -9.1,
+   "peak_db": -1.0,
+   "bytes": 75515,
+   "gain": 0.9,
+   "use": "delay = distance / 340 s",
+   "full_until_m": 20,
+   "gone_at_m": 300,
+   "made_layer": true,
+   "recordings": [
+    "dirt",
+    "ex_land",
+    "ex_sand",
+    "gunline",
+    "rocks",
+    "stone"
+   ]
+  },
+  "cannon_load": {
+   "file": "small/cannon_load.m4a",
+   "master": "master/cannon_load.wav",
+   "group": "cannon",
+   "place": "near",
+   "seconds": 2.6,
+   "channels": 1,
+   "lufs": -9.5,
+   "peak_db": -1.0,
+   "bytes": 38590,
+   "gain": 0.5,
+   "use": "1 s after the shot; slam at 0.95 s",
+   "full_until_m": 4,
+   "gone_at_m": 40,
+   "made_layer": true,
+   "recordings": [
+    "bigmetal",
+    "metaldoor",
+    "metalhit",
+    "metalstone",
+    "scrape"
+   ]
+  },
+  "dead_01": {
+   "file": "small/dead_01.m4a",
+   "master": "master/dead_01.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 2.2539,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -2.4,
+   "bytes": 24437,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "wheeze"
+   ]
+  },
+  "dead_02": {
+   "file": "small/dead_02.m4a",
+   "master": "master/dead_02.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 2.1186,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -2.7,
+   "bytes": 23133,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "wheeze"
+   ]
+  },
+  "dead_03": {
+   "file": "small/dead_03.m4a",
+   "master": "master/dead_03.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 3.3333,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -3.0,
+   "bytes": 35521,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "wheeze"
+   ]
+  },
+  "dead_04": {
+   "file": "small/dead_04.m4a",
+   "master": "master/dead_04.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.75,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -4.4,
+   "bytes": 19439,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "moans"
+   ]
+  },
+  "dead_05": {
+   "file": "small/dead_05.m4a",
+   "master": "master/dead_05.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.4,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -1.0,
+   "bytes": 15744,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "moans"
+   ]
+  },
+  "dead_06": {
+   "file": "small/dead_06.m4a",
+   "master": "master/dead_06.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.3857,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -2.4,
+   "bytes": 15527,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "wolf"
+   ]
+  },
+  "dead_07": {
+   "file": "small/dead_07.m4a",
+   "master": "master/dead_07.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 2.1944,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -5.3,
+   "bytes": 23785,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "wolfbreath"
+   ]
+  },
+  "dead_08": {
+   "file": "small/dead_08.m4a",
+   "master": "master/dead_08.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 3.9464,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -1.0,
+   "bytes": 41607,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "sleep"
+   ]
+  },
+  "dead_09": {
+   "file": "small/dead_09.m4a",
+   "master": "master/dead_09.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 3.9238,
+   "channels": 1,
+   "lufs": -14.3,
+   "peak_db": -1.0,
+   "bytes": 41389,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "sleep"
+   ]
+  },
+  "dead_10": {
+   "file": "small/dead_10.m4a",
+   "master": "master/dead_10.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 4.6428,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -1.0,
+   "bytes": 48779,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "sleep"
+   ]
+  },
+  "dead_11": {
+   "file": "small/dead_11.m4a",
+   "master": "master/dead_11.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.2297,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -1.0,
+   "bytes": 14005,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "breath"
+   ]
+  },
+  "dead_12": {
+   "file": "small/dead_12.m4a",
+   "master": "master/dead_12.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 2.3333,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -5.6,
+   "bytes": 25307,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "breath"
+   ]
+  },
+  "dead_13": {
+   "file": "small/dead_13.m4a",
+   "master": "master/dead_13.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.5285,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -2.2,
+   "bytes": 17048,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "breath"
+   ]
+  },
+  "dead_14": {
+   "file": "small/dead_14.m4a",
+   "master": "master/dead_14.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.9774,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -1.2,
+   "bytes": 21612,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "mutant"
+   ]
+  },
+  "dead_15": {
+   "file": "small/dead_15.m4a",
+   "master": "master/dead_15.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.6285,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -5.0,
+   "bytes": 18135,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "inout"
+   ]
+  },
+  "dead_16": {
+   "file": "small/dead_16.m4a",
+   "master": "master/dead_16.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 2.987,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -5.2,
+   "bytes": 32044,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "menGrunt"
+   ]
+  },
+  "dead_17": {
+   "file": "small/dead_17.m4a",
+   "master": "master/dead_17.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.8448,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -1.4,
+   "bytes": 20308,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "grunts"
+   ]
+  },
+  "dead_18": {
+   "file": "small/dead_18.m4a",
+   "master": "master/dead_18.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 2.7419,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -1.0,
+   "bytes": 29436,
+   "gain": 0.45,
+   "use": "pick at random, pitch 0.9 to 1.1; at most 8 at once, nearest first; one body speaks every 4 to 12 s",
+   "full_until_m": 3,
+   "gone_at_m": 45,
+   "made_layer": false,
+   "recordings": [
+    "wheeze"
+   ]
+  },
+  "dead_attack_1": {
+   "file": "small/dead_attack_1.m4a",
+   "master": "master/dead_attack_1.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 2.6315,
+   "channels": 1,
+   "lufs": -11.0,
+   "peak_db": -3.7,
+   "bytes": 28349,
+   "gain": 0.7,
+   "use": "when one reaches a machine or the edge",
+   "full_until_m": 4,
+   "gone_at_m": 50,
+   "made_layer": false,
+   "recordings": [
+    "wolf"
+   ]
+  },
+  "dead_attack_2": {
+   "file": "small/dead_attack_2.m4a",
+   "master": "master/dead_attack_2.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 2.8378,
+   "channels": 1,
+   "lufs": -11.0,
+   "peak_db": -3.2,
+   "bytes": 30523,
+   "gain": 0.7,
+   "use": "when one reaches a machine or the edge",
+   "full_until_m": 4,
+   "gone_at_m": 50,
+   "made_layer": false,
+   "recordings": [
+    "wolf"
+   ]
+  },
+  "dead_attack_3": {
+   "file": "small/dead_attack_3.m4a",
+   "master": "master/dead_attack_3.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.7763,
+   "channels": 1,
+   "lufs": -11.0,
+   "peak_db": -3.5,
+   "bytes": 19656,
+   "gain": 0.7,
+   "use": "when one reaches a machine or the edge",
+   "full_until_m": 4,
+   "gone_at_m": 50,
+   "made_layer": false,
+   "recordings": [
+    "wolfbreath"
+   ]
+  },
+  "dead_attack_4": {
+   "file": "small/dead_attack_4.m4a",
+   "master": "master/dead_attack_4.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.4951,
+   "channels": 1,
+   "lufs": -11.3,
+   "peak_db": -1.0,
+   "bytes": 16831,
+   "gain": 0.7,
+   "use": "when one reaches a machine or the edge",
+   "full_until_m": 4,
+   "gone_at_m": 50,
+   "made_layer": false,
+   "recordings": [
+    "growl"
+   ]
+  },
+  "dead_death_1": {
+   "file": "small/dead_death_1.m4a",
+   "master": "master/dead_death_1.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.5645,
+   "channels": 1,
+   "lufs": -16.0,
+   "peak_db": -3.6,
+   "bytes": 17483,
+   "gain": 0.35,
+   "use": "only one kill in 6, or it is a choir",
+   "full_until_m": 3,
+   "gone_at_m": 30,
+   "made_layer": false,
+   "recordings": [
+    "grunts"
+   ]
+  },
+  "dead_death_2": {
+   "file": "small/dead_death_2.m4a",
+   "master": "master/dead_death_2.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.0344,
+   "channels": 1,
+   "lufs": -16.0,
+   "peak_db": -4.4,
+   "bytes": 12049,
+   "gain": 0.35,
+   "use": "only one kill in 6, or it is a choir",
+   "full_until_m": 3,
+   "gone_at_m": 30,
+   "made_layer": false,
+   "recordings": [
+    "growl"
+   ]
+  },
+  "dead_death_3": {
+   "file": "small/dead_death_3.m4a",
+   "master": "master/dead_death_3.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.5193,
+   "channels": 1,
+   "lufs": -16.0,
+   "peak_db": -5.6,
+   "bytes": 17048,
+   "gain": 0.35,
+   "use": "only one kill in 6, or it is a choir",
+   "full_until_m": 3,
+   "gone_at_m": 30,
+   "made_layer": false,
+   "recordings": [
+    "outbreath"
+   ]
+  },
+  "dead_death_4": {
+   "file": "small/dead_death_4.m4a",
+   "master": "master/dead_death_4.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.0869,
+   "channels": 1,
+   "lufs": -16.0,
+   "peak_db": -4.1,
+   "bytes": 12484,
+   "gain": 0.35,
+   "use": "only one kill in 6, or it is a choir",
+   "full_until_m": 3,
+   "gone_at_m": 30,
+   "made_layer": false,
+   "recordings": [
+    "moans"
+   ]
+  },
+  "horde_loop": {
+   "file": "small/horde_loop.m4a",
+   "master": "master/horde_loop.wav",
+   "group": "dead",
+   "place": "far",
+   "seconds": 20.0,
+   "channels": 2,
+   "lufs": -13.4,
+   "peak_db": -3.0,
+   "bytes": 328751,
+   "gain": 0.5,
+   "use": "bed, gain = number alive / 1500",
+   "loop": {
+    "start_s": 0.1,
+    "end_s": 20.1,
+    "master_samples": 960000
+   },
+   "join": {
+    "step_at_join": 0.0035,
+    "largest_step_inside": 0.0091,
+    "level_jump_at_join_db": 2.4,
+    "level_jump_inside_db": 2.7
+   },
+   "made_layer": false,
+   "recordings": [
+    "breath",
+    "grunts",
+    "inout",
+    "menGrunt",
+    "moans",
+    "mutant",
+    "sleep",
+    "wheeze",
+    "wolf",
+    "wolfbreath",
+    "zombies"
+   ]
+  },
+  "horde_near_loop": {
+   "file": "small/horde_near_loop.m4a",
+   "master": "master/horde_near_loop.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 16.0,
+   "channels": 2,
+   "lufs": -9.9,
+   "peak_db": -1.0,
+   "bytes": 264173,
+   "gain": 0.45,
+   "use": "bed, gain = number within 25 m / 80",
+   "loop": {
+    "start_s": 0.1,
+    "end_s": 16.1,
+    "master_samples": 768000
+   },
+   "join": {
+    "step_at_join": 0.0023,
+    "largest_step_inside": 0.0712,
+    "level_jump_at_join_db": 2.1,
+    "level_jump_inside_db": 2.3
+   },
+   "made_layer": false,
+   "recordings": [
+    "breath",
+    "grunts",
+    "inout",
+    "menGrunt",
+    "moans",
+    "mud",
+    "mutant",
+    "sleep",
+    "trail",
+    "wheeze",
+    "wolf",
+    "wolfbreath"
+   ]
+  },
+  "feet_loop": {
+   "file": "small/feet_loop.m4a",
+   "master": "master/feet_loop.wav",
+   "group": "dead",
+   "place": "mid",
+   "seconds": 12.0,
+   "channels": 2,
+   "lufs": -11.5,
+   "peak_db": -2.0,
+   "bytes": 199251,
+   "gain": 0.4,
+   "use": "bed, gain = number walking within 40 m / 200",
+   "loop": {
+    "start_s": 0.1,
+    "end_s": 12.1,
+    "master_samples": 576000
+   },
+   "join": {
+    "step_at_join": 0.0087,
+    "largest_step_inside": 0.1641,
+    "level_jump_at_join_db": 4.2,
+    "level_jump_inside_db": 4.9
+   },
+   "made_layer": false,
+   "recordings": [
+    "climbing",
+    "mud",
+    "trail"
+   ]
+  },
+  "claws_1": {
+   "file": "small/claws_1.m4a",
+   "master": "master/claws_1.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 0.85,
+   "channels": 1,
+   "lufs": -17.0,
+   "peak_db": -1.0,
+   "bytes": 10093,
+   "gain": 0.4,
+   "use": "climbing hands; 1 and 2 concrete, 3 and 4 steel plates of a machine",
+   "full_until_m": 3,
+   "gone_at_m": 25,
+   "made_layer": false,
+   "recordings": [
+    "dirt",
+    "dragslide"
+   ]
+  },
+  "claws_2": {
+   "file": "small/claws_2.m4a",
+   "master": "master/claws_2.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 0.85,
+   "channels": 1,
+   "lufs": -17.0,
+   "peak_db": -1.0,
+   "bytes": 10093,
+   "gain": 0.4,
+   "use": "climbing hands; 1 and 2 concrete, 3 and 4 steel plates of a machine",
+   "full_until_m": 3,
+   "gone_at_m": 25,
+   "made_layer": false,
+   "recordings": [
+    "dirt",
+    "dragslide"
+   ]
+  },
+  "claws_3": {
+   "file": "small/claws_3.m4a",
+   "master": "master/claws_3.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.1,
+   "channels": 1,
+   "lufs": -17.0,
+   "peak_db": -5.4,
+   "bytes": 12701,
+   "gain": 0.4,
+   "use": "climbing hands; 1 and 2 concrete, 3 and 4 steel plates of a machine",
+   "full_until_m": 3,
+   "gone_at_m": 25,
+   "made_layer": false,
+   "recordings": [
+    "clanks",
+    "scrape"
+   ]
+  },
+  "claws_4": {
+   "file": "small/claws_4.m4a",
+   "master": "master/claws_4.wav",
+   "group": "dead",
+   "place": "near",
+   "seconds": 1.1,
+   "channels": 1,
+   "lufs": -17.0,
+   "peak_db": -4.9,
+   "bytes": 12701,
+   "gain": 0.4,
+   "use": "climbing hands; 1 and 2 concrete, 3 and 4 steel plates of a machine",
+   "full_until_m": 3,
+   "gone_at_m": 25,
+   "made_layer": false,
+   "recordings": [
+    "clanks",
+    "scrape"
+   ]
+  },
+  "servo_turn_loop": {
+   "file": "small/servo_turn_loop.m4a",
+   "master": "master/servo_turn_loop.wav",
+   "group": "machine",
+   "place": "near",
+   "seconds": 3.0,
+   "channels": 1,
+   "lufs": -15.2,
+   "peak_db": -4.0,
+   "bytes": 47079,
+   "gain": 0.3,
+   "use": "gain and pitch 0.8 to 1.25 with turning speed",
+   "full_until_m": 3,
+   "gone_at_m": 35,
+   "loop": {
+    "start_s": 0.1,
+    "end_s": 3.1,
+    "master_samples": 144000
+   },
+   "join": {
+    "step_at_join": 0.0067,
+    "largest_step_inside": 0.0195,
+    "level_jump_at_join_db": 4.0,
+    "level_jump_inside_db": 3.7
+   },
+   "made_layer": false,
+   "recordings": [
+    "crane",
+    "crank",
+    "motor"
+   ]
+  },
+  "step_1": {
+   "file": "small/step_1.m4a",
+   "master": "master/step_1.wav",
+   "group": "machine",
+   "place": "near",
+   "seconds": 1.9,
+   "channels": 1,
+   "lufs": -9.7,
+   "peak_db": -1.0,
+   "bytes": 20960,
+   "gain": 0.7,
+   "use": "at foot contact, in turn",
+   "full_until_m": 6,
+   "gone_at_m": 90,
+   "made_layer": true,
+   "recordings": [
+    "dirt",
+    "gunline",
+    "metalstone",
+    "sandbags",
+    "stone"
+   ]
+  },
+  "step_2": {
+   "file": "small/step_2.m4a",
+   "master": "master/step_2.wav",
+   "group": "machine",
+   "place": "near",
+   "seconds": 1.9,
+   "channels": 1,
+   "lufs": -9.8,
+   "peak_db": -1.0,
+   "bytes": 20960,
+   "gain": 0.7,
+   "use": "at foot contact, in turn",
+   "full_until_m": 6,
+   "gone_at_m": 90,
+   "made_layer": true,
+   "recordings": [
+    "dirt",
+    "gunline",
+    "metalstone",
+    "sandbags",
+    "stone"
+   ]
+  },
+  "step_3": {
+   "file": "small/step_3.m4a",
+   "master": "master/step_3.wav",
+   "group": "machine",
+   "place": "near",
+   "seconds": 1.9,
+   "channels": 1,
+   "lufs": -9.5,
+   "peak_db": -1.0,
+   "bytes": 20960,
+   "gain": 0.7,
+   "use": "at foot contact, in turn",
+   "full_until_m": 6,
+   "gone_at_m": 90,
+   "made_layer": true,
+   "recordings": [
+    "dirt",
+    "gunline",
+    "metalstone",
+    "sandbags",
+    "stone"
+   ]
+  },
+  "step_4": {
+   "file": "small/step_4.m4a",
+   "master": "master/step_4.wav",
+   "group": "machine",
+   "place": "near",
+   "seconds": 1.9,
+   "channels": 1,
+   "lufs": -9.9,
+   "peak_db": -1.0,
+   "bytes": 20960,
+   "gain": 0.7,
+   "use": "at foot contact, in turn",
+   "full_until_m": 6,
+   "gone_at_m": 90,
+   "made_layer": true,
+   "recordings": [
+    "dirt",
+    "gunline",
+    "metalstone",
+    "sandbags",
+    "stone"
+   ]
+  },
+  "plate_hit_1": {
+   "file": "small/plate_hit_1.m4a",
+   "master": "master/plate_hit_1.wav",
+   "group": "machine",
+   "place": "near",
+   "seconds": 1.1,
+   "channels": 1,
+   "lufs": -11.0,
+   "peak_db": -1.1,
+   "bytes": 12701,
+   "gain": 0.6,
+   "use": "blow on the own machine",
+   "full_until_m": 5,
+   "gone_at_m": 60,
+   "made_layer": true,
+   "recordings": [
+    "barrel",
+    "hardcrash",
+    "metalhit"
+   ]
+  },
+  "plate_hit_2": {
+   "file": "small/plate_hit_2.m4a",
+   "master": "master/plate_hit_2.wav",
+   "group": "machine",
+   "place": "near",
+   "seconds": 1.1,
+   "channels": 1,
+   "lufs": -11.0,
+   "peak_db": -1.0,
+   "bytes": 12701,
+   "gain": 0.6,
+   "use": "blow on the own machine",
+   "full_until_m": 5,
+   "gone_at_m": 60,
+   "made_layer": true,
+   "recordings": [
+    "barrel",
+    "hardcrash",
+    "metalhit"
+   ]
+  },
+  "plate_hit_3": {
+   "file": "small/plate_hit_3.m4a",
+   "master": "master/plate_hit_3.wav",
+   "group": "machine",
+   "place": "near",
+   "seconds": 1.1,
+   "channels": 1,
+   "lufs": -11.0,
+   "peak_db": -1.0,
+   "bytes": 12701,
+   "gain": 0.6,
+   "use": "blow on the own machine",
+   "full_until_m": 5,
+   "gone_at_m": 60,
+   "made_layer": true,
+   "recordings": [
+    "barrel",
+    "hardcrash",
+    "metalhit"
+   ]
+  },
+  "plate_hit_4": {
+   "file": "small/plate_hit_4.m4a",
+   "master": "master/plate_hit_4.wav",
+   "group": "machine",
+   "place": "near",
+   "seconds": 1.1,
+   "channels": 1,
+   "lufs": -11.0,
+   "peak_db": -1.7,
+   "bytes": 12701,
+   "gain": 0.6,
+   "use": "blow on the own machine",
+   "full_until_m": 5,
+   "gone_at_m": 60,
+   "made_layer": true,
+   "recordings": [
+    "barrel",
+    "hardcrash",
+    "metalhit"
+   ]
+  },
+  "machine_falls": {
+   "file": "small/machine_falls.m4a",
+   "master": "master/machine_falls.wav",
+   "group": "machine",
+   "place": "near",
+   "seconds": 5.8,
+   "channels": 1,
+   "lufs": -8.0,
+   "peak_db": -1.7,
+   "bytes": 60515,
+   "gain": 0.9,
+   "use": "body strikes the ground at 1.75 s",
+   "full_until_m": 10,
+   "gone_at_m": 200,
+   "made_layer": true,
+   "recordings": [
+    "crusher",
+    "dirt",
+    "ex_violent",
+    "girders",
+    "metalstone",
+    "rattle",
+    "rocks",
+    "stone"
+   ]
+  },
+  "belt_empty": {
+   "file": "small/belt_empty.m4a",
+   "master": "master/belt_empty.wav",
+   "group": "machine",
+   "place": "near",
+   "seconds": 1.5,
+   "channels": 1,
+   "lufs": -12.0,
+   "peak_db": -3.3,
+   "bytes": 16831,
+   "gain": 0.6,
+   "use": "instead of gun_down when the belt is out",
+   "full_until_m": 4,
+   "gone_at_m": 30,
+   "made_layer": false,
+   "recordings": [
+    "brass",
+    "metalhit",
+    "motor"
+   ]
+  },
+  "reload": {
+   "file": "small/reload.m4a",
+   "master": "master/reload.wav",
+   "group": "machine",
+   "place": "near",
+   "seconds": 3.6,
+   "channels": 1,
+   "lufs": -9.5,
+   "peak_db": -4.0,
+   "bytes": 38129,
+   "gain": 0.5,
+   "use": "locked at 2.95 s",
+   "full_until_m": 4,
+   "gone_at_m": 40,
+   "made_layer": true,
+   "recordings": [
+    "metalhit",
+    "metalstone",
+    "motor",
+    "rattle"
+   ]
+  },
+  "creak_1": {
+   "file": "small/creak_1.m4a",
+   "master": "master/creak_1.wav",
+   "group": "slope",
+   "place": "mid",
+   "seconds": 3.8,
+   "channels": 1,
+   "lufs": -12.0,
+   "peak_db": -4.9,
+   "bytes": 40303,
+   "gain": 0.7,
+   "use": "warning before a slide",
+   "full_until_m": 15,
+   "gone_at_m": 200,
+   "made_layer": false,
+   "recordings": [
+    "dirt",
+    "doorcreak",
+    "dragbody",
+    "girders"
+   ]
+  },
+  "creak_2": {
+   "file": "small/creak_2.m4a",
+   "master": "master/creak_2.wav",
+   "group": "slope",
+   "place": "mid",
+   "seconds": 3.8,
+   "channels": 1,
+   "lufs": -12.0,
+   "peak_db": -4.6,
+   "bytes": 40303,
+   "gain": 0.7,
+   "use": "warning before a slide",
+   "full_until_m": 15,
+   "gone_at_m": 200,
+   "made_layer": false,
+   "recordings": [
+    "dirt",
+    "doorcreak",
+    "dragbody",
+    "girders"
+   ]
+  },
+  "creak_3": {
+   "file": "small/creak_3.m4a",
+   "master": "master/creak_3.wav",
+   "group": "slope",
+   "place": "mid",
+   "seconds": 3.8,
+   "channels": 1,
+   "lufs": -12.0,
+   "peak_db": -5.2,
+   "bytes": 40303,
+   "gain": 0.7,
+   "use": "warning before a slide",
+   "full_until_m": 15,
+   "gone_at_m": 200,
+   "made_layer": false,
+   "recordings": [
+    "dirt",
+    "doorcreak",
+    "dragbody",
+    "girders"
+   ]
+  },
+  "slide_1": {
+   "file": "small/slide_1.m4a",
+   "master": "master/slide_1.wav",
+   "group": "slope",
+   "place": "mid",
+   "seconds": 5.2,
+   "channels": 1,
+   "lufs": -8.0,
+   "peak_db": -2.0,
+   "bytes": 54429,
+   "gain": 0.9,
+   "use": "mass is loudest from 1 to 2.3 s",
+   "full_until_m": 15,
+   "gone_at_m": 250,
+   "made_layer": true,
+   "recordings": [
+    "boulders",
+    "dirtfall",
+    "dragground",
+    "landslide",
+    "sandbags",
+    "stonefall"
+   ]
+  },
+  "slide_2": {
+   "file": "small/slide_2.m4a",
+   "master": "master/slide_2.wav",
+   "group": "slope",
+   "place": "mid",
+   "seconds": 6.4,
+   "channels": 1,
+   "lufs": -8.0,
+   "peak_db": -1.5,
+   "bytes": 66600,
+   "gain": 0.9,
+   "use": "mass is loudest from 1 to 2.3 s",
+   "full_until_m": 15,
+   "gone_at_m": 250,
+   "made_layer": true,
+   "recordings": [
+    "boulders",
+    "dirtfall",
+    "dragground",
+    "landslide",
+    "sandbags",
+    "stonefall"
+   ]
+  },
+  "bullet_body_1": {
+   "file": "small/bullet_body_1.m4a",
+   "master": "master/bullet_body_1.wav",
+   "group": "slope",
+   "place": "mid",
+   "seconds": 0.26,
+   "channels": 1,
+   "lufs": -15.0,
+   "peak_db": -1.1,
+   "bytes": 4225,
+   "gain": 0.35,
+   "use": "at most 10 a second, not 34",
+   "full_until_m": 5,
+   "gone_at_m": 60,
+   "made_layer": false,
+   "recordings": [
+    "mud",
+    "padded",
+    "punches"
+   ]
+  },
+  "bullet_body_2": {
+   "file": "small/bullet_body_2.m4a",
+   "master": "master/bullet_body_2.wav",
+   "group": "slope",
+   "place": "mid",
+   "seconds": 0.26,
+   "channels": 1,
+   "lufs": -15.0,
+   "peak_db": -2.7,
+   "bytes": 4225,
+   "gain": 0.35,
+   "use": "at most 10 a second, not 34",
+   "full_until_m": 5,
+   "gone_at_m": 60,
+   "made_layer": false,
+   "recordings": [
+    "mud",
+    "padded",
+    "punches"
+   ]
+  },
+  "bullet_body_3": {
+   "file": "small/bullet_body_3.m4a",
+   "master": "master/bullet_body_3.wav",
+   "group": "slope",
+   "place": "mid",
+   "seconds": 0.26,
+   "channels": 1,
+   "lufs": -15.0,
+   "peak_db": -1.1,
+   "bytes": 4225,
+   "gain": 0.35,
+   "use": "at most 10 a second, not 34",
+   "full_until_m": 5,
+   "gone_at_m": 60,
+   "made_layer": false,
+   "recordings": [
+    "mud",
+    "padded",
+    "punches"
+   ]
+  },
+  "bullet_body_4": {
+   "file": "small/bullet_body_4.m4a",
+   "master": "master/bullet_body_4.wav",
+   "group": "slope",
+   "place": "mid",
+   "seconds": 0.26,
+   "channels": 1,
+   "lufs": -15.0,
+   "peak_db": -1.9,
+   "bytes": 4225,
+   "gain": 0.35,
+   "use": "at most 10 a second, not 34",
+   "full_until_m": 5,
+   "gone_at_m": 60,
+   "made_layer": false,
+   "recordings": [
+    "mud",
+    "padded",
+    "punches"
+   ]
+  },
+  "bullet_ground_1": {
+   "file": "small/bullet_ground_1.m4a",
+   "master": "master/bullet_ground_1.wav",
+   "group": "slope",
+   "place": "mid",
+   "seconds": 0.55,
+   "channels": 1,
+   "lufs": -13.0,
+   "peak_db": -1.5,
+   "bytes": 7051,
+   "gain": 0.3,
+   "use": "at most 8 a second",
+   "full_until_m": 5,
+   "gone_at_m": 60,
+   "made_layer": false,
+   "recordings": [
+    "dirt",
+    "fifty",
+    "stone"
+   ]
+  },
+  "bullet_ground_2": {
+   "file": "small/bullet_ground_2.m4a",
+   "master": "master/bullet_ground_2.wav",
+   "group": "slope",
+   "place": "mid",
+   "seconds": 0.55,
+   "channels": 1,
+   "lufs": -13.1,
+   "peak_db": -1.0,
+   "bytes": 7051,
+   "gain": 0.3,
+   "use": "at most 8 a second",
+   "full_until_m": 5,
+   "gone_at_m": 60,
+   "made_layer": false,
+   "recordings": [
+    "dirt",
+    "fifty",
+    "stone"
+   ]
+  },
+  "bullet_ground_3": {
+   "file": "small/bullet_ground_3.m4a",
+   "master": "master/bullet_ground_3.wav",
+   "group": "slope",
+   "place": "mid",
+   "seconds": 0.55,
+   "channels": 1,
+   "lufs": -13.0,
+   "peak_db": -2.3,
+   "bytes": 7051,
+   "gain": 0.3,
+   "use": "at most 8 a second",
+   "full_until_m": 5,
+   "gone_at_m": 60,
+   "made_layer": false,
+   "recordings": [
+    "dirt",
+    "fifty",
+    "stone"
+   ]
+  },
+  "bullet_ground_4": {
+   "file": "small/bullet_ground_4.m4a",
+   "master": "master/bullet_ground_4.wav",
+   "group": "slope",
+   "place": "mid",
+   "seconds": 0.55,
+   "channels": 1,
+   "lufs": -13.0,
+   "peak_db": -1.0,
+   "bytes": 7051,
+   "gain": 0.3,
+   "use": "at most 8 a second",
+   "full_until_m": 5,
+   "gone_at_m": 60,
+   "made_layer": false,
+   "recordings": [
+    "dirt",
+    "fifty",
+    "stone"
+   ]
+  },
+  "wind_loop": {
+   "file": "small/wind_loop.m4a",
+   "master": "master/wind_loop.wav",
+   "group": "air",
+   "place": "bed",
+   "seconds": 20.0,
+   "channels": 2,
+   "lufs": -14.8,
+   "peak_db": -6.0,
+   "bytes": 328751,
+   "gain": 0.35,
+   "use": "bed, always",
+   "loop": {
+    "start_s": 0.1,
+    "end_s": 20.1,
+    "master_samples": 960000
+   },
+   "join": {
+    "step_at_join": 0.0055,
+    "largest_step_inside": 0.034,
+    "level_jump_at_join_db": 2.7,
+    "level_jump_inside_db": 3.2
+   },
+   "made_layer": false,
+   "recordings": [
+    "wind_open",
+    "wind_peak",
+    "wind_rough"
+   ]
+  },
+  "horn": {
+   "file": "small/horn.m4a",
+   "master": "master/horn.wav",
+   "group": "air",
+   "place": "far",
+   "seconds": 6.2,
+   "channels": 1,
+   "lufs": -12.7,
+   "peak_db": -2.0,
+   "bytes": 64644,
+   "gain": 0.8,
+   "use": "lamp or end; not more than once in 20 s",
+   "full_until_m": 40,
+   "gone_at_m": 1000,
+   "made_layer": false,
+   "recordings": [
+    "foghorn"
+   ]
+  },
+  "rocket_launch_1": {
+   "file": "small/rocket_launch_1.m4a",
+   "master": "master/rocket_launch_1.wav",
+   "group": "rocket",
+   "place": "near",
+   "seconds": 3.4,
+   "channels": 1,
+   "lufs": -9.5,
+   "peak_db": -3.8,
+   "bytes": 50091,
+   "gain": 0.8,
+   "use": "one tube; a salvo: one every 0.12 to 0.3 s, variants in turn, pitch 0.95 to 1.05, at most 4 at once",
+   "full_until_m": 8,
+   "gone_at_m": 200,
+   "made_layer": true,
+   "recordings": [
+    "himars",
+    "smallrocket",
+    "v2"
+   ]
+  },
+  "rocket_launch_2": {
+   "file": "small/rocket_launch_2.m4a",
+   "master": "master/rocket_launch_2.wav",
+   "group": "rocket",
+   "place": "near",
+   "seconds": 3.4,
+   "channels": 1,
+   "lufs": -9.5,
+   "peak_db": -1.2,
+   "bytes": 50091,
+   "gain": 0.8,
+   "use": "one tube; a salvo: one every 0.12 to 0.3 s, variants in turn, pitch 0.95 to 1.05, at most 4 at once",
+   "full_until_m": 8,
+   "gone_at_m": 200,
+   "made_layer": true,
+   "recordings": [
+    "m270",
+    "smallrocket",
+    "v2"
+   ]
+  },
+  "rocket_launch_3": {
+   "file": "small/rocket_launch_3.m4a",
+   "master": "master/rocket_launch_3.wav",
+   "group": "rocket",
+   "place": "near",
+   "seconds": 3.4,
+   "channels": 1,
+   "lufs": -9.5,
+   "peak_db": -3.5,
+   "bytes": 50091,
+   "gain": 0.8,
+   "use": "one tube; a salvo: one every 0.12 to 0.3 s, variants in turn, pitch 0.95 to 1.05, at most 4 at once",
+   "full_until_m": 8,
+   "gone_at_m": 200,
+   "made_layer": true,
+   "recordings": [
+    "himars",
+    "smallrocket",
+    "v2"
+   ]
+  },
+  "rocket_fly_loop": {
+   "file": "small/rocket_fly_loop.m4a",
+   "master": "master/rocket_fly_loop.wav",
+   "group": "rocket",
+   "place": "near",
+   "seconds": 2.5,
+   "channels": 1,
+   "lufs": -13.9,
+   "peak_db": -3.0,
+   "bytes": 40103,
+   "gain": 0.45,
+   "use": "on the rocket; pitch 1.15 coming, 0.85 going; fade in 0.1 s",
+   "full_until_m": 5,
+   "gone_at_m": 90,
+   "loop": {
+    "start_s": 0.1,
+    "end_s": 2.6,
+    "master_samples": 120000
+   },
+   "join": {
+    "step_at_join": 0.0213,
+    "largest_step_inside": 0.0797,
+    "level_jump_at_join_db": 1.1,
+    "level_jump_inside_db": 1.8
+   },
+   "made_layer": false,
+   "recordings": [
+    "himars",
+    "steam2",
+    "v2"
+   ]
+  },
+  "rocket_hit_1": {
+   "file": "small/rocket_hit_1.m4a",
+   "master": "master/rocket_hit_1.wav",
+   "group": "rocket",
+   "place": "mid",
+   "seconds": 2.1,
+   "channels": 1,
+   "lufs": -11.0,
+   "peak_db": -1.2,
+   "bytes": 31629,
+   "gain": 0.75,
+   "use": "delay = distance / 340 s",
+   "full_until_m": 15,
+   "gone_at_m": 200,
+   "made_layer": true,
+   "recordings": [
+    "dirt",
+    "ex_fall",
+    "gunline",
+    "rocks",
+    "stone"
+   ]
+  },
+  "rocket_hit_2": {
+   "file": "small/rocket_hit_2.m4a",
+   "master": "master/rocket_hit_2.wav",
+   "group": "rocket",
+   "place": "mid",
+   "seconds": 2.1,
+   "channels": 1,
+   "lufs": -11.0,
+   "peak_db": -1.8,
+   "bytes": 31629,
+   "gain": 0.75,
+   "use": "delay = distance / 340 s",
+   "full_until_m": 15,
+   "gone_at_m": 200,
+   "made_layer": true,
+   "recordings": [
+    "dirt",
+    "ex_violent",
+    "gunline",
+    "rocks",
+    "stone"
+   ]
+  },
+  "rocket_hit_3": {
+   "file": "small/rocket_hit_3.m4a",
+   "master": "master/rocket_hit_3.wav",
+   "group": "rocket",
+   "place": "mid",
+   "seconds": 2.1,
+   "channels": 1,
+   "lufs": -11.0,
+   "peak_db": -2.1,
+   "bytes": 31629,
+   "gain": 0.75,
+   "use": "delay = distance / 340 s",
+   "full_until_m": 15,
+   "gone_at_m": 200,
+   "made_layer": true,
+   "recordings": [
+    "dirt",
+    "ex_land",
+    "gunline",
+    "rocks",
+    "stone"
+   ]
+  },
+  "rack_load": {
+   "file": "small/rack_load.m4a",
+   "master": "master/rack_load.wav",
+   "group": "rocket",
+   "place": "near",
+   "seconds": 3.3,
+   "channels": 1,
+   "lufs": -11.0,
+   "peak_db": -2.7,
+   "bytes": 48578,
+   "gain": 0.5,
+   "use": "locked at 2.0 s and 2.45 s",
+   "full_until_m": 4,
+   "gone_at_m": 40,
+   "made_layer": true,
+   "recordings": [
+    "coupling",
+    "metalhit",
+    "metalstone",
+    "motor",
+    "ratchet"
+   ]
+  },
+  "siege_1": {
+   "file": "small/siege_1.m4a",
+   "master": "master/siege_1.wav",
+   "group": "siege",
+   "place": "near",
+   "seconds": 8.0,
+   "channels": 1,
+   "lufs": -9.0,
+   "peak_db": -1.0,
+   "bytes": 115165,
+   "gain": 1.0,
+   "use": "turn everything else down 12 dB for 1.2 s; never two within 3 s",
+   "full_until_m": 20,
+   "gone_at_m": 400,
+   "made_layer": true,
+   "recordings": [
+    "ex_long",
+    "gunline",
+    "inch8",
+    "m777",
+    "thunder"
+   ]
+  },
+  "siege_2": {
+   "file": "small/siege_2.m4a",
+   "master": "master/siege_2.wav",
+   "group": "siege",
+   "place": "near",
+   "seconds": 8.0,
+   "channels": 1,
+   "lufs": -8.5,
+   "peak_db": -1.0,
+   "bytes": 115165,
+   "gain": 1.0,
+   "use": "turn everything else down 12 dB for 1.2 s; never two within 3 s",
+   "full_until_m": 20,
+   "gone_at_m": 400,
+   "made_layer": true,
+   "recordings": [
+    "ex_long",
+    "gunline",
+    "inch6",
+    "thunder"
+   ]
+  },
+  "siege_far": {
+   "file": "small/siege_far.m4a",
+   "master": "master/siege_far.wav",
+   "group": "siege",
+   "place": "far",
+   "seconds": 8.0,
+   "channels": 1,
+   "lufs": -10.9,
+   "peak_db": -2.0,
+   "bytes": 115165,
+   "gain": 0.85,
+   "use": "delay = distance / 340 s",
+   "full_until_m": 100,
+   "gone_at_m": 1500,
+   "made_layer": true,
+   "recordings": [
+    "ex_long",
+    "m777",
+    "thunder"
+   ]
+  },
+  "steam_loop": {
+   "file": "small/steam_loop.m4a",
+   "master": "master/steam_loop.wav",
+   "group": "steam",
+   "place": "near",
+   "seconds": 4.0,
+   "channels": 1,
+   "lufs": -14.4,
+   "peak_db": -4.0,
+   "bytes": 61290,
+   "gain": 0.45,
+   "use": "while steam blows; has one piston stroke every 4 s",
+   "full_until_m": 4,
+   "gone_at_m": 60,
+   "loop": {
+    "start_s": 0.1,
+    "end_s": 4.1,
+    "master_samples": 192000
+   },
+   "join": {
+    "step_at_join": 0.004,
+    "largest_step_inside": 0.1064,
+    "level_jump_at_join_db": 0.9,
+    "level_jump_inside_db": 2.2
+   },
+   "made_layer": false,
+   "recordings": [
+    "steam",
+    "steamclose",
+    "steamengine"
+   ]
+  },
+  "steam_on": {
+   "file": "small/steam_on.m4a",
+   "master": "master/steam_on.wav",
+   "group": "steam",
+   "place": "near",
+   "seconds": 1.95,
+   "channels": 1,
+   "lufs": -13.0,
+   "peak_db": -2.7,
+   "bytes": 21395,
+   "gain": 0.6,
+   "use": "valve opens; blend into steam_loop from 1.3 to 1.9 s",
+   "full_until_m": 4,
+   "gone_at_m": 60,
+   "made_layer": false,
+   "recordings": [
+    "blasts",
+    "metalhit",
+    "steam",
+    "steamclose"
+   ]
+  },
+  "steam_off": {
+   "file": "small/steam_off.m4a",
+   "master": "master/steam_off.wav",
+   "group": "steam",
+   "place": "near",
+   "seconds": 1.75,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -1.7,
+   "bytes": 19439,
+   "gain": 0.6,
+   "use": "at the same moment stop steam_loop with a 30 ms fade",
+   "full_until_m": 4,
+   "gone_at_m": 60,
+   "made_layer": false,
+   "recordings": [
+    "metalhit",
+    "steam",
+    "steamclose",
+    "steamengine"
+   ]
+  },
+  "ele_step_1": {
+   "file": "small/ele_step_1.m4a",
+   "master": "master/ele_step_1.wav",
+   "group": "elephant",
+   "place": "near",
+   "seconds": 2.8,
+   "channels": 1,
+   "lufs": -9.0,
+   "peak_db": -1.0,
+   "bytes": 30088,
+   "gain": 0.9,
+   "use": "at foot contact, in turn",
+   "full_until_m": 10,
+   "gone_at_m": 160,
+   "made_layer": true,
+   "recordings": [
+    "dirt",
+    "girders",
+    "m777",
+    "metalstone",
+    "ram",
+    "stone"
+   ]
+  },
+  "ele_step_2": {
+   "file": "small/ele_step_2.m4a",
+   "master": "master/ele_step_2.wav",
+   "group": "elephant",
+   "place": "near",
+   "seconds": 2.8,
+   "channels": 1,
+   "lufs": -8.7,
+   "peak_db": -1.0,
+   "bytes": 30088,
+   "gain": 0.9,
+   "use": "at foot contact, in turn",
+   "full_until_m": 10,
+   "gone_at_m": 160,
+   "made_layer": true,
+   "recordings": [
+    "dirt",
+    "girders",
+    "m777",
+    "metalstone",
+    "ram",
+    "stone"
+   ]
+  },
+  "ele_step_3": {
+   "file": "small/ele_step_3.m4a",
+   "master": "master/ele_step_3.wav",
+   "group": "elephant",
+   "place": "near",
+   "seconds": 2.8,
+   "channels": 1,
+   "lufs": -8.8,
+   "peak_db": -1.0,
+   "bytes": 30088,
+   "gain": 0.9,
+   "use": "at foot contact, in turn",
+   "full_until_m": 10,
+   "gone_at_m": 160,
+   "made_layer": true,
+   "recordings": [
+    "dirt",
+    "girders",
+    "m777",
+    "metalstone",
+    "ram",
+    "stone"
+   ]
+  },
+  "ele_step_4": {
+   "file": "small/ele_step_4.m4a",
+   "master": "master/ele_step_4.wav",
+   "group": "elephant",
+   "place": "near",
+   "seconds": 2.8,
+   "channels": 1,
+   "lufs": -9.0,
+   "peak_db": -1.0,
+   "bytes": 30088,
+   "gain": 0.9,
+   "use": "at foot contact, in turn",
+   "full_until_m": 10,
+   "gone_at_m": 160,
+   "made_layer": true,
+   "recordings": [
+    "dirt",
+    "girders",
+    "m777",
+    "metalstone",
+    "ram",
+    "stone"
+   ]
+  },
+  "ele_servo_loop": {
+   "file": "small/ele_servo_loop.m4a",
+   "master": "master/ele_servo_loop.wav",
+   "group": "elephant",
+   "place": "near",
+   "seconds": 4.0,
+   "channels": 1,
+   "lufs": -15.6,
+   "peak_db": -4.0,
+   "bytes": 61290,
+   "gain": 0.4,
+   "use": "gain and pitch 0.8 to 1.2 with speed",
+   "full_until_m": 5,
+   "gone_at_m": 60,
+   "loop": {
+    "start_s": 0.1,
+    "end_s": 4.1,
+    "master_samples": 192000
+   },
+   "join": {
+    "step_at_join": 0.0042,
+    "largest_step_inside": 0.0117,
+    "level_jump_at_join_db": 1.5,
+    "level_jump_inside_db": 3.2
+   },
+   "made_layer": true,
+   "recordings": [
+    "crane",
+    "crank",
+    "generator",
+    "motor"
+   ]
+  },
+  "crane_groan_1": {
+   "file": "small/crane_groan_1.m4a",
+   "master": "master/crane_groan_1.wav",
+   "group": "tools",
+   "place": "mid",
+   "seconds": 4.2,
+   "channels": 1,
+   "lufs": -12.0,
+   "peak_db": -4.4,
+   "bytes": 44215,
+   "gain": 0.7,
+   "use": "the tower bends; louder and closer together before crane_fall",
+   "full_until_m": 15,
+   "gone_at_m": 200,
+   "made_layer": false,
+   "recordings": [
+    "crusher",
+    "girders",
+    "trainbrake"
+   ]
+  },
+  "crane_groan_2": {
+   "file": "small/crane_groan_2.m4a",
+   "master": "master/crane_groan_2.wav",
+   "group": "tools",
+   "place": "mid",
+   "seconds": 4.2,
+   "channels": 1,
+   "lufs": -12.0,
+   "peak_db": -4.8,
+   "bytes": 44215,
+   "gain": 0.7,
+   "use": "the tower bends; louder and closer together before crane_fall",
+   "full_until_m": 15,
+   "gone_at_m": 200,
+   "made_layer": false,
+   "recordings": [
+    "crusher",
+    "girders",
+    "trainbrake"
+   ]
+  },
+  "crane_groan_3": {
+   "file": "small/crane_groan_3.m4a",
+   "master": "master/crane_groan_3.wav",
+   "group": "tools",
+   "place": "mid",
+   "seconds": 4.2,
+   "channels": 1,
+   "lufs": -12.0,
+   "peak_db": -4.5,
+   "bytes": 44215,
+   "gain": 0.7,
+   "use": "the tower bends; louder and closer together before crane_fall",
+   "full_until_m": 15,
+   "gone_at_m": 200,
+   "made_layer": false,
+   "recordings": [
+    "crusher",
+    "girders",
+    "trainbrake"
+   ]
+  },
+  "crane_fall": {
+   "file": "small/crane_fall.m4a",
+   "master": "master/crane_fall.wav",
+   "group": "tools",
+   "place": "mid",
+   "seconds": 6.8,
+   "channels": 1,
+   "lufs": -8.5,
+   "peak_db": -2.5,
+   "bytes": 70729,
+   "gain": 1.0,
+   "use": "tears loose at 0 s, strikes the stone at exactly 2.6 s: start 2.6 s before the blow in the picture",
+   "full_until_m": 20,
+   "gone_at_m": 350,
+   "made_layer": true,
+   "recordings": [
+    "blasts",
+    "crusher",
+    "dirt",
+    "ex_violent",
+    "girders",
+    "metalfall",
+    "metalhit",
+    "metalstone",
+    "miscmetal",
+    "rocks",
+    "stick",
+    "stone",
+    "whipcrack",
+    "whoosh"
+   ]
+  },
+  "cable_snap_1": {
+   "file": "small/cable_snap_1.m4a",
+   "master": "master/cable_snap_1.wav",
+   "group": "tools",
+   "place": "mid",
+   "seconds": 1.7,
+   "channels": 1,
+   "lufs": -12.0,
+   "peak_db": -3.7,
+   "bytes": 18787,
+   "gain": 0.75,
+   "use": "one cable",
+   "full_until_m": 12,
+   "gone_at_m": 200,
+   "made_layer": true,
+   "recordings": [
+    "metalhit",
+    "miscmetal",
+    "stick",
+    "whipcrack",
+    "whoosh"
+   ]
+  },
+  "cable_snap_2": {
+   "file": "small/cable_snap_2.m4a",
+   "master": "master/cable_snap_2.wav",
+   "group": "tools",
+   "place": "mid",
+   "seconds": 1.7,
+   "channels": 1,
+   "lufs": -12.0,
+   "peak_db": -4.0,
+   "bytes": 18787,
+   "gain": 0.75,
+   "use": "one cable",
+   "full_until_m": 12,
+   "gone_at_m": 200,
+   "made_layer": true,
+   "recordings": [
+    "metalhit",
+    "miscmetal",
+    "stick",
+    "whipcrack",
+    "whoosh"
+   ]
+  },
+  "lattice_climb_loop": {
+   "file": "small/lattice_climb_loop.m4a",
+   "master": "master/lattice_climb_loop.wav",
+   "group": "tools",
+   "place": "mid",
+   "seconds": 8.0,
+   "channels": 1,
+   "lufs": -16.0,
+   "peak_db": -3.0,
+   "bytes": 118191,
+   "gain": 0.45,
+   "use": "gain with the number climbing on steel",
+   "full_until_m": 8,
+   "gone_at_m": 80,
+   "loop": {
+    "start_s": 0.1,
+    "end_s": 8.1,
+    "master_samples": 384000
+   },
+   "join": {
+    "step_at_join": 0.0009,
+    "largest_step_inside": 0.0194,
+    "level_jump_at_join_db": 2.8,
+    "level_jump_inside_db": 6.4
+   },
+   "made_layer": false,
+   "recordings": [
+    "clanks",
+    "metalstairs",
+    "scrape"
+   ]
+  },
+  "ladder_up": {
+   "file": "small/ladder_up.m4a",
+   "master": "master/ladder_up.wav",
+   "group": "tools",
+   "place": "near",
+   "seconds": 2.6,
+   "channels": 1,
+   "lufs": -13.0,
+   "peak_db": -4.8,
+   "bytes": 27915,
+   "gain": 0.6,
+   "use": "strikes the wall at 1.7 s",
+   "full_until_m": 6,
+   "gone_at_m": 80,
+   "made_layer": true,
+   "recordings": [
+    "barrel",
+    "metalstone",
+    "rattle",
+    "scrape",
+    "stone"
+   ]
+  },
+  "ladder_falls": {
+   "file": "small/ladder_falls.m4a",
+   "master": "master/ladder_falls.wav",
+   "group": "tools",
+   "place": "near",
+   "seconds": 2.5,
+   "channels": 1,
+   "lufs": -11.0,
+   "peak_db": -4.4,
+   "bytes": 27045,
+   "gain": 0.6,
+   "use": "strikes the ground at 0.75 s",
+   "full_until_m": 6,
+   "gone_at_m": 80,
+   "made_layer": true,
+   "recordings": [
+    "metalfall",
+    "metalstone",
+    "scrape"
+   ]
+  },
+  "tram_push_loop": {
+   "file": "small/tram_push_loop.m4a",
+   "master": "master/tram_push_loop.wav",
+   "group": "tools",
+   "place": "near",
+   "seconds": 8.0,
+   "channels": 1,
+   "lufs": -14.0,
+   "peak_db": -2.0,
+   "bytes": 118191,
+   "gain": 0.7,
+   "use": "heaves twice in 4 s; gain and pitch 0.85 to 1.1 with speed; silent when it stands",
+   "full_until_m": 10,
+   "gone_at_m": 120,
+   "loop": {
+    "start_s": 0.1,
+    "end_s": 8.1,
+    "master_samples": 384000
+   },
+   "join": {
+    "step_at_join": 0.0028,
+    "largest_step_inside": 0.0633,
+    "level_jump_at_join_db": 2.3,
+    "level_jump_inside_db": 4.8
+   },
+   "made_layer": false,
+   "recordings": [
+    "breath",
+    "dragground",
+    "girders",
+    "grunts",
+    "moans",
+    "mud",
+    "rattle",
+    "trail"
+   ]
+  },
+  "door_hit_1": {
+   "file": "small/door_hit_1.m4a",
+   "master": "master/door_hit_1.wav",
+   "group": "tools",
+   "place": "mid",
+   "seconds": 0.6,
+   "channels": 1,
+   "lufs": -13.1,
+   "peak_db": -1.0,
+   "bytes": 7703,
+   "gain": 0.35,
+   "use": "at most 8 a second",
+   "full_until_m": 5,
+   "gone_at_m": 70,
+   "made_layer": true,
+   "recordings": [
+    "barrel",
+    "fifty",
+    "gallery"
+   ]
+  },
+  "door_hit_2": {
+   "file": "small/door_hit_2.m4a",
+   "master": "master/door_hit_2.wav",
+   "group": "tools",
+   "place": "mid",
+   "seconds": 0.6,
+   "channels": 1,
+   "lufs": -13.3,
+   "peak_db": -1.0,
+   "bytes": 7703,
+   "gain": 0.35,
+   "use": "at most 8 a second",
+   "full_until_m": 5,
+   "gone_at_m": 70,
+   "made_layer": true,
+   "recordings": [
+    "barrel",
+    "fifty",
+    "gallery"
+   ]
+  },
+  "door_hit_3": {
+   "file": "small/door_hit_3.m4a",
+   "master": "master/door_hit_3.wav",
+   "group": "tools",
+   "place": "mid",
+   "seconds": 0.6,
+   "channels": 1,
+   "lufs": -13.1,
+   "peak_db": -1.0,
+   "bytes": 7703,
+   "gain": 0.35,
+   "use": "at most 8 a second",
+   "full_until_m": 5,
+   "gone_at_m": 70,
+   "made_layer": true,
+   "recordings": [
+    "barrel",
+    "fifty",
+    "gallery"
+   ]
+  },
+  "rope_throw": {
+   "file": "small/rope_throw.m4a",
+   "master": "master/rope_throw.wav",
+   "group": "tools",
+   "place": "near",
+   "seconds": 1.45,
+   "channels": 1,
+   "lufs": -16.0,
+   "peak_db": -9.6,
+   "bytes": 16179,
+   "gain": 0.5,
+   "use": "rope lands at 0.95 s",
+   "full_until_m": 4,
+   "gone_at_m": 40,
+   "made_layer": false,
+   "recordings": [
+    "dragbody",
+    "padded",
+    "whoosh"
+   ]
+  },
+  "arm_wind_loop": {
+   "file": "small/arm_wind_loop.m4a",
+   "master": "master/arm_wind_loop.wav",
+   "group": "tools",
+   "place": "near",
+   "seconds": 4.0,
+   "channels": 1,
+   "lufs": -17.0,
+   "peak_db": -3.0,
+   "bytes": 61290,
+   "gain": 0.5,
+   "use": "six clicks a second; pitch follows the winding speed",
+   "full_until_m": 6,
+   "gone_at_m": 70,
+   "loop": {
+    "start_s": 0.1,
+    "end_s": 4.1,
+    "master_samples": 192000
+   },
+   "join": {
+    "step_at_join": 0.0018,
+    "largest_step_inside": 0.0239,
+    "level_jump_at_join_db": 6.1,
+    "level_jump_inside_db": 8.4
+   },
+   "made_layer": true,
+   "recordings": [
+    "bigratchet",
+    "doorcreak",
+    "ratchet"
+   ]
+  },
+  "arm_throw": {
+   "file": "small/arm_throw.m4a",
+   "master": "master/arm_throw.wav",
+   "group": "tools",
+   "place": "near",
+   "seconds": 2.2,
+   "channels": 1,
+   "lufs": -11.0,
+   "peak_db": -2.2,
+   "bytes": 24003,
+   "gain": 0.8,
+   "use": "arm let go at 0 s, strikes the beam at about 0.95 s",
+   "full_until_m": 10,
+   "gone_at_m": 150,
+   "made_layer": true,
+   "recordings": [
+    "beam",
+    "catapult",
+    "ram",
+    "whoosh"
+   ]
+  },
+  "body_lands": {
+   "file": "small/body_lands.m4a",
+   "master": "master/body_lands.wav",
+   "group": "tools",
+   "place": "mid",
+   "seconds": 1.1,
+   "channels": 1,
+   "lufs": -13.0,
+   "peak_db": -5.7,
+   "bytes": 12701,
+   "gain": 0.6,
+   "use": "thrown body strikes stone or earth",
+   "full_until_m": 6,
+   "gone_at_m": 80,
+   "made_layer": true,
+   "recordings": [
+    "dirt",
+    "dirtfall",
+    "mud",
+    "padded",
+    "sandbags"
+   ]
+  },
+  "horde_howl_1": {
+   "file": "small/horde_howl_1.m4a",
+   "master": "master/horde_howl_1.wav",
+   "group": "dead",
+   "place": "far",
+   "seconds": 5.3,
+   "channels": 2,
+   "lufs": -11.0,
+   "peak_db": -1.6,
+   "bytes": 87708,
+   "gain": 0.8,
+   "use": "bed from the direction of the field, when a signal is given; not more than once in 8 s",
+   "made_layer": false,
+   "recordings": [
+    "angry",
+    "boomen",
+    "boos",
+    "breath",
+    "growl",
+    "grunts",
+    "inout",
+    "menGrunt",
+    "moans",
+    "mutant",
+    "sleep",
+    "wheeze",
+    "wolf",
+    "wolfbreath"
+   ]
+  },
+  "horde_howl_2": {
+   "file": "small/horde_howl_2.m4a",
+   "master": "master/horde_howl_2.wav",
+   "group": "dead",
+   "place": "far",
+   "seconds": 4.5,
+   "channels": 2,
+   "lufs": -11.0,
+   "peak_db": -1.8,
+   "bytes": 74585,
+   "gain": 0.8,
+   "use": "bed from the direction of the field, when a signal is given; not more than once in 8 s",
+   "made_layer": false,
+   "recordings": [
+    "angry",
+    "boomen",
+    "boos",
+    "breath",
+    "growl",
+    "grunts",
+    "inout",
+    "menGrunt",
+    "mutant",
+    "sleep",
+    "wheeze",
+    "wolf",
+    "wolfbreath"
+   ]
+  },
+  "horde_howl_3": {
+   "file": "small/horde_howl_3.m4a",
+   "master": "master/horde_howl_3.wav",
+   "group": "dead",
+   "place": "far",
+   "seconds": 5.9,
+   "channels": 2,
+   "lufs": -11.0,
+   "peak_db": -1.4,
+   "bytes": 97377,
+   "gain": 0.8,
+   "use": "bed from the direction of the field, when a signal is given; not more than once in 8 s",
+   "made_layer": false,
+   "recordings": [
+    "angry",
+    "boomen",
+    "boos",
+    "breath",
+    "growl",
+    "grunts",
+    "inout",
+    "menGrunt",
+    "moans",
+    "mutant",
+    "sleep",
+    "wheeze",
+    "wolf",
+    "wolfbreath"
+   ]
+  },
+  "growl_far_1": {
+   "file": "small/growl_far_1.m4a",
+   "master": "master/growl_far_1.wav",
+   "group": "dead",
+   "place": "far",
+   "seconds": 3.5539,
+   "channels": 1,
+   "lufs": -16.0,
+   "peak_db": -4.0,
+   "bytes": 37695,
+   "gain": 0.4,
+   "use": "single voices from the dark, one every 3 to 8 s, with panning",
+   "full_until_m": 25,
+   "gone_at_m": 150,
+   "made_layer": false,
+   "recordings": [
+    "wheeze"
+   ]
+  },
+  "growl_far_2": {
+   "file": "small/growl_far_2.m4a",
+   "master": "master/growl_far_2.wav",
+   "group": "dead",
+   "place": "far",
+   "seconds": 3.6852,
+   "channels": 1,
+   "lufs": -16.0,
+   "peak_db": -4.8,
+   "bytes": 38999,
+   "gain": 0.4,
+   "use": "single voices from the dark, one every 3 to 8 s, with panning",
+   "full_until_m": 25,
+   "gone_at_m": 150,
+   "made_layer": false,
+   "recordings": [
+    "wolfbreath"
+   ]
+  },
+  "growl_far_3": {
+   "file": "small/growl_far_3.m4a",
+   "master": "master/growl_far_3.wav",
+   "group": "dead",
+   "place": "far",
+   "seconds": 5.0369,
+   "channels": 1,
+   "lufs": -16.0,
+   "peak_db": -1.0,
+   "bytes": 52908,
+   "gain": 0.4,
+   "use": "single voices from the dark, one every 3 to 8 s, with panning",
+   "full_until_m": 25,
+   "gone_at_m": 150,
+   "made_layer": false,
+   "recordings": [
+    "sleep"
+   ]
+  },
+  "growl_far_4": {
+   "file": "small/growl_far_4.m4a",
+   "master": "master/growl_far_4.wav",
+   "group": "dead",
+   "place": "far",
+   "seconds": 3.3588,
+   "channels": 1,
+   "lufs": -16.0,
+   "peak_db": -6.0,
+   "bytes": 35739,
+   "gain": 0.4,
+   "use": "single voices from the dark, one every 3 to 8 s, with panning",
+   "full_until_m": 25,
+   "gone_at_m": 150,
+   "made_layer": false,
+   "recordings": [
+    "moans"
+   ]
+  },
+  "growl_far_5": {
+   "file": "small/growl_far_5.m4a",
+   "master": "master/growl_far_5.wav",
+   "group": "dead",
+   "place": "far",
+   "seconds": 2.9984,
+   "channels": 1,
+   "lufs": -16.0,
+   "peak_db": -3.9,
+   "bytes": 32044,
+   "gain": 0.4,
+   "use": "single voices from the dark, one every 3 to 8 s, with panning",
+   "full_until_m": 25,
+   "gone_at_m": 150,
+   "made_layer": false,
+   "recordings": [
+    "breath"
+   ]
+  },
+  "growl_far_6": {
+   "file": "small/growl_far_6.m4a",
+   "master": "master/growl_far_6.wav",
+   "group": "dead",
+   "place": "far",
+   "seconds": 4.1862,
+   "channels": 1,
+   "lufs": -16.0,
+   "peak_db": -4.0,
+   "bytes": 44215,
+   "gain": 0.4,
+   "use": "single voices from the dark, one every 3 to 8 s, with panning",
+   "full_until_m": 25,
+   "gone_at_m": 150,
+   "made_layer": false,
+   "recordings": [
+    "wheeze"
+   ]
+  }
+ }
+}
