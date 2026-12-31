@@ -32,10 +32,14 @@ The guards also choose the wall: straight, one tooth, three teeth, or a pocket a
 | S | back behind the line |
 | Space | sweep with the claw |
 | G held | at the edge of an open bay: jump down among the dead (Rhino). At the foot of the wall: climb back up |
+| R | shake off the dead who hang on your machine |
+| E | on the ground: two engines lift the Rhino back to the edge, with at most four hanging on. In the fall: a soft landing for half the fuel |
 | F | siege cannon (Elephant) |
 | Q | the claw arm as a shield against thrown cars and buses (Elephant) |
 | 1 to 6 | jump into another machine |
 | Tab | the fight from outside, with the map |
+
+![Two engines lift a Rhino back to the edge of the wall](pictures/flight.jpg)
 
 | Lead the dead | |
 |---|---|
